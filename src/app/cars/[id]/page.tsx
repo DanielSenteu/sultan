@@ -41,7 +41,7 @@ export async function generateMetadata({
   const { id } = await params;
   const { data: car } = await supabaseAdmin
     .from("cars")
-    .select("title, description, price, images, status")
+    .select("*")
     .eq("id", id)
     .single();
 
