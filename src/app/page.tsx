@@ -91,7 +91,7 @@ export default async function HomePage() {
             playsInline
             className="absolute inset-0 w-full h-full object-cover"
           >
-            <source src="/hero-tunnel.mp4" type="video/mp4" />
+            <source src="https://jkjdksadooftrhzjpyxi.supabase.co/storage/v1/object/public/assets/hero-tunnel.mp4" type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-navy-dark/75" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold/5 rounded-full blur-[120px]" />
