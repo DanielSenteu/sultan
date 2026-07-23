@@ -39,11 +39,12 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
-  const { data: car } = await supabaseAdmin
+  const { data } = await supabaseAdmin
     .from("cars")
     .select("*")
     .eq("id", id)
     .single();
+  const car = data as Car | null;
 
   if (!car) return { title: "Car Not Found" };
 

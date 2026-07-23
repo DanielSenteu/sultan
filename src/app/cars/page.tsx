@@ -155,12 +155,12 @@ export default async function CarsPage({
     .select("make, body_type")
     .eq("status", "published");
 
-  const makes: string[] = [...new Set<string>(
-    (allCars ?? []).map((c: Car) => c.make).filter(Boolean)
+  const makes: string[] = [...new Set(
+    (allCars ?? []).map((c: Car) => c.make).filter(Boolean) as string[]
   )].sort();
 
-  const bodyTypes: string[] = [...new Set<string>(
-    (allCars ?? []).map((c: Car) => c.body_type).filter(Boolean)
+  const bodyTypes: string[] = [...new Set(
+    (allCars ?? []).map((c: Car) => c.body_type).filter(Boolean) as string[]
   )].sort();
 
   const totalCount = count ?? 0;
